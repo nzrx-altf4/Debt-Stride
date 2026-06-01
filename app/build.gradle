@@ -1,0 +1,56 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'com.debtstride.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.debtstride.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            // R8/minification left off for the scaffold; enable when shipping.
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // --- AndroidX baseline (Java, no -ktx artifacts) ---
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // --- MVVM: ViewModel + LiveData (required by the brief) ---
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.8.4'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.8.4'
+
+    // --- Firebase (BoM controls all Firebase versions) ---
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation 'com.google.firebase:firebase-auth'        // Auth (email/password)
+    implementation 'com.google.firebase:firebase-firestore'   // Cloud Firestore (locked DB choice)
+    implementation 'com.google.firebase:firebase-messaging'   // FCM notifications
+
+    // --- Unit tests (InterestCalculator, Phase 4) ---
+    testImplementation 'junit:junit:4.13.2'
+}

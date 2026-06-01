@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895607339248",
+    "project_id": "debtstride-13426",
+    "storage_bucket": "debtstride-13426.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895607339248:android:d5a69b6ca5c145936daa35",
+        "android_client_info": {
+          "package_name": "com.debtstride.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNYVMzHJ9TlGMfMrK0kzsrNGc1JnMSWpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,20 @@
+# Android / Gradle build artifacts
+*.iml
+.gradle/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+/.idea/
+
+# Machine-specific (SDK path)
+/local.properties
+
+# NOTE on Firebase:
+#   app/google-services.json in this repo is a clearly-marked PLACEHOLDER.
+#   Once you drop in your real config, treat it as a secret and consider
+#   uncommenting the next line so live keys never get committed.
+# /app/google-services.json
